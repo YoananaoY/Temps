@@ -9,11 +9,11 @@ Pasek na górze ekranu z temperaturami CPU / GPU / płyty / dysków. Jasne szkł
 
 -----------------------------------------------
 
-#Temps – hardware temperature widget
+# Temps – hardware temperature widget
 
 A top-of-screen bar displaying CPU / GPU / motherboard / drive temperatures. Light glass, black text.
 
-##Controls
+## Controls
 Left-click + drag – move
 Right-click – Close menu
 Esc - close
