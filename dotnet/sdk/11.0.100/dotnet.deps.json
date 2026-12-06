@@ -1,0 +1,1842 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "Azure.Core/1.63.0": {
+        "dependencies": {
+          "Microsoft.Bcl.AsyncInterfaces": "11.0.0",
+          "Microsoft.Identity.Client": "4.90.0",
+          "Microsoft.Identity.Client.Extensions.Msal": "4.90.0",
+          "System.ClientModel": "1.16.0",
+          "System.Memory.Data": "10.0.10"
+        },
+        "runtime": {
+          "lib/net10.0/Azure.Core.dll": {
+            "assemblyVersion": "1.63.0.0",
+            "fileVersion": "1.6300.26.47507",
+            "localPath": "Azure.Core.dll"
+          }
+        }
+      },
+      "Azure.Monitor.OpenTelemetry.Exporter/1.10.0": {
+        "dependencies": {
+          "Azure.Core": "1.63.0",
+          "OpenTelemetry.Extensions.Hosting": "1.18.0",
+          "OpenTelemetry.PersistentStorage.FileSystem": "1.1.1"
+        },
+        "runtime": {
+          "lib/net10.0/Azure.Monitor.OpenTelemetry.Exporter.dll": {
+            "assemblyVersion": "1.10.0.0",
+            "fileVersion": "1.1000.26.50602",
+            "localPath": "Azure.Monitor.OpenTelemetry.Exporter.dll"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.DeveloperCertificates.XPlat/11.0.0-rtm.26529.118": {
+        "runtime": {
+          "lib/net11.0/Microsoft.AspNetCore.DeveloperCertificates.XPlat.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.AspNetCore.DeveloperCertificates.XPlat.dll"
+          }
+        }
+      },
+      "Microsoft.Bcl.AsyncInterfaces/11.0.0": {
+        "runtime": {
+          "lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Bcl.AsyncInterfaces.dll"
+          }
+        }
+      },
+      "Microsoft.Build/18.12.2-1.26529.118": {
+        "dependencies": {
+          "Microsoft.Build.Framework": "18.12.2-1.26529.118",
+          "System.Configuration.ConfigurationManager": "11.0.0",
+          "System.Diagnostics.EventLog": "11.0.0",
+          "System.Reflection.MetadataLoadContext": "11.0.0",
+          "System.Security.Cryptography.ProtectedData": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Build.dll": {
+            "assemblyVersion": "15.1.0.0",
+            "fileVersion": "18.12.2.53018",
+            "localPath": "Microsoft.Build.dll"
+          }
+        }
+      },
+      "Microsoft.Build.Framework/18.12.2-1.26529.118": {
+        "dependencies": {
+          "Microsoft.NET.StringTools": "18.12.2-1.26529.118"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Build.Framework.dll": {
+            "assemblyVersion": "15.1.0.0",
+            "fileVersion": "18.12.2.53018",
+            "localPath": "Microsoft.Build.Framework.dll"
+          }
+        }
+      },
+      "Microsoft.Build.Localization/18.12.2-1.26529.118": {},
+      "Microsoft.Build.NuGetSdkResolver/8.0.0-rc.53118": {
+        "dependencies": {
+          "Microsoft.Build.Framework": "18.12.2-1.26529.118",
+          "NuGet.Commands": "8.0.0-rc.53118"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Build.NuGetSdkResolver.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.53118",
+            "localPath": "Microsoft.Build.NuGetSdkResolver.dll"
+          }
+        }
+      },
+      "Microsoft.Build.Tasks.Core/18.12.2-1.26529.118": {
+        "dependencies": {
+          "Microsoft.Build.Framework": "18.12.2-1.26529.118",
+          "Microsoft.Build.Utilities.Core": "18.12.2-1.26529.118",
+          "System.CodeDom": "11.0.0",
+          "System.Configuration.ConfigurationManager": "11.0.0",
+          "System.Diagnostics.EventLog": "11.0.0",
+          "System.Formats.Nrbf": "11.0.0",
+          "System.Resources.Extensions": "11.0.0",
+          "System.Security.Cryptography.Pkcs": "11.0.0",
+          "System.Security.Cryptography.ProtectedData": "11.0.0",
+          "System.Security.Cryptography.Xml": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Build.Tasks.Core.dll": {
+            "assemblyVersion": "15.1.0.0",
+            "fileVersion": "18.12.2.53018",
+            "localPath": "Microsoft.Build.Tasks.Core.dll"
+          }
+        }
+      },
+      "Microsoft.Build.Utilities.Core/18.12.2-1.26529.118": {
+        "dependencies": {
+          "Microsoft.Build.Framework": "18.12.2-1.26529.118",
+          "System.Configuration.ConfigurationManager": "11.0.0",
+          "System.Diagnostics.EventLog": "11.0.0",
+          "System.Security.Cryptography.ProtectedData": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Build.Utilities.Core.dll": {
+            "assemblyVersion": "15.1.0.0",
+            "fileVersion": "18.12.2.53018",
+            "localPath": "Microsoft.Build.Utilities.Core.dll"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.Common/5.12.0-1.26529.118": {
+        "runtime": {
+          "lib/net10.0/Microsoft.CodeAnalysis.dll": {
+            "assemblyVersion": "5.12.0.0",
+            "fileVersion": "5.1200.26.53018",
+            "localPath": "Microsoft.CodeAnalysis.dll"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.CSharp/5.12.0-1.26529.118": {
+        "dependencies": {
+          "Microsoft.CodeAnalysis.Common": "5.12.0-1.26529.118"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.CodeAnalysis.CSharp.dll": {
+            "assemblyVersion": "5.12.0.0",
+            "fileVersion": "5.1200.26.53018",
+            "localPath": "Microsoft.CodeAnalysis.CSharp.dll"
+          }
+        }
+      },
+      "Microsoft.Deployment.DotNet.Releases/2.0.0-preview.1.26529.118": {
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Deployment.DotNet.Releases.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.26.53018",
+            "localPath": "Microsoft.Deployment.DotNet.Releases.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration/11.0.0": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Binder/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.Binder.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.Binder.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.EnvironmentVariables/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.EnvironmentVariables.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.EnvironmentVariables.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/11.0.0": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.DependencyInjection.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyModel/11.0.0": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.DependencyModel.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.DependencyModel.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileSystemGlobbing/11.0.0": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.FileSystemGlobbing.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.FileSystemGlobbing.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Logging.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Logging.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Configuration/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0",
+          "Microsoft.Extensions.Configuration.Binder": "11.0.0",
+          "Microsoft.Extensions.Logging": "11.0.0",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Logging.Configuration.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Logging.Configuration.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Console/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging": "11.0.0",
+          "Microsoft.Extensions.Logging.Configuration": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Logging.Console.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Logging.Console.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Options.ConfigurationExtensions/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Binder": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Options.ConfigurationExtensions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Options.ConfigurationExtensions.dll"
+          }
+        }
+      },
+      "Microsoft.Identity.Client/4.90.0": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Abstractions": "8.14.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Identity.Client.dll": {
+            "assemblyVersion": "4.90.0.0",
+            "fileVersion": "4.90.0.0",
+            "localPath": "Microsoft.Identity.Client.dll"
+          }
+        }
+      },
+      "Microsoft.Identity.Client.Extensions.Msal/4.90.0": {
+        "dependencies": {
+          "Microsoft.Identity.Client": "4.90.0",
+          "System.Security.Cryptography.ProtectedData": "11.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Identity.Client.Extensions.Msal.dll": {
+            "assemblyVersion": "4.90.0.0",
+            "fileVersion": "4.90.0.0",
+            "localPath": "Microsoft.Identity.Client.Extensions.Msal.dll"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Abstractions/8.14.0": {
+        "runtime": {
+          "lib/net9.0/Microsoft.IdentityModel.Abstractions.dll": {
+            "assemblyVersion": "8.14.0.0",
+            "fileVersion": "8.14.0.60815",
+            "localPath": "Microsoft.IdentityModel.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.NET.HostModel/11.0.0-rtm.26529.118": {
+        "runtime": {
+          "lib/net11.0/Microsoft.NET.HostModel.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.NET.HostModel.dll"
+          }
+        }
+      },
+      "Microsoft.NET.StringTools/18.12.2-1.26529.118": {
+        "runtime": {
+          "lib/net11.0/Microsoft.NET.StringTools.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "18.12.2.53018",
+            "localPath": "Microsoft.NET.StringTools.dll"
+          }
+        }
+      },
+      "Microsoft.TestPlatform.Build/18.12.0-hotfix-26529-118": {
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.TestPlatform.Build.dll": {
+            "assemblyVersion": "15.0.0.0",
+            "fileVersion": "18.1200.26.53018",
+            "localPath": "Microsoft.TestPlatform.Build.dll"
+          }
+        },
+        "runtimeTargets": {}
+      },
+      "Microsoft.VisualStudio.SolutionPersistence/1.0.52": {
+        "runtime": {
+          "lib/net8.0/Microsoft.VisualStudio.SolutionPersistence.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.52.6595",
+            "localPath": "Microsoft.VisualStudio.SolutionPersistence.dll"
+          }
+        }
+      },
+      "Newtonsoft.Json/13.0.4": {
+        "runtime": {
+          "lib/net6.0/Newtonsoft.Json.dll": {
+            "assemblyVersion": "13.0.0.0",
+            "fileVersion": "13.0.4.30916",
+            "localPath": "Newtonsoft.Json.dll"
+          }
+        }
+      },
+      "NuGet.Build.Tasks/8.0.0-rc.53118": {
+        "dependencies": {
+          "Microsoft.Build.Utilities.Core": "18.12.2-1.26529.118",
+          "NuGet.Build.Tasks.Pack": "8.0.0-rc.53118",
+          "NuGet.Commands": "8.0.0-rc.53118"
+        },
+        "runtime": {
+          "lib/net10.0/NuGet.Build.Tasks.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.53118",
+            "localPath": "NuGet.Build.Tasks.dll"
+          }
+        },
+        "runtimeTargets": {}
+      },
+      "NuGet.Build.Tasks.Console/8.0.0-rc.53118": {
+        "dependencies": {
+          "Microsoft.Build": "18.12.2-1.26529.118",
+          "Microsoft.Build.Framework": "18.12.2-1.26529.118",
+          "Microsoft.Build.Utilities.Core": "18.12.2-1.26529.118",
+          "NuGet.Build.Tasks": "8.0.0-rc.53118"
+        },
+        "runtimeTargets": {}
+      },
+      "NuGet.Build.Tasks.Pack/8.0.0-rc.53118": {
+        "runtime": {
+          "lib/net10.0/NuGet.Build.Tasks.Pack.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.53118",
+            "localPath": "NuGet.Build.Tasks.Pack.dll"
+          }
+        }
+      },
+      "NuGet.CommandLine.XPlat/8.0.0-rc.53118": {
+        "dependencies": {
+          "Microsoft.Build": "18.12.2-1.26529.118",
+          "NuGet.Commands": "8.0.0-rc.53118",
+          "Spectre.Console": "0.54.0",
+          "System.CommandLine": "3.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/NuGet.CommandLine.XPlat.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.53118",
+            "localPath": "NuGet.CommandLine.XPlat.dll"
+          }
+        }
+      },
+      "NuGet.Commands/8.0.0-rc.53118": {
+        "dependencies": {
+          "Microsoft.Extensions.FileSystemGlobbing": "11.0.0",
+          "NuGet.Credentials": "8.0.0-rc.53118",
+          "NuGet.ProjectModel": "8.0.0-rc.53118"
+        },
+        "runtime": {
+          "lib/net10.0/NuGet.Commands.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.53118",
+            "localPath": "NuGet.Commands.dll"
+          }
+        }
+      },
+      "NuGet.Common/8.0.0-rc.53118": {
+        "dependencies": {
+          "NuGet.Frameworks": "8.0.0-rc.53118"
+        },
+        "runtime": {
+          "lib/net10.0/NuGet.Common.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.53118",
+            "localPath": "NuGet.Common.dll"
+          }
+        }
+      },
+      "NuGet.Configuration/8.0.0-rc.53118": {
+        "dependencies": {
+          "NuGet.Common": "8.0.0-rc.53118",
+          "System.Security.Cryptography.ProtectedData": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/NuGet.Configuration.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.53118",
+            "localPath": "NuGet.Configuration.dll"
+          }
+        }
+      },
+      "NuGet.Credentials/8.0.0-rc.53118": {
+        "dependencies": {
+          "NuGet.Protocol": "8.0.0-rc.53118"
+        },
+        "runtime": {
+          "lib/net10.0/NuGet.Credentials.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.53118",
+            "localPath": "NuGet.Credentials.dll"
+          }
+        }
+      },
+      "NuGet.DependencyResolver.Core/8.0.0-rc.53118": {
+        "dependencies": {
+          "NuGet.Configuration": "8.0.0-rc.53118",
+          "NuGet.LibraryModel": "8.0.0-rc.53118",
+          "NuGet.Protocol": "8.0.0-rc.53118"
+        },
+        "runtime": {
+          "lib/net10.0/NuGet.DependencyResolver.Core.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.53118",
+            "localPath": "NuGet.DependencyResolver.Core.dll"
+          }
+        }
+      },
+      "NuGet.Frameworks/8.0.0-rc.53118": {
+        "runtime": {
+          "lib/net10.0/NuGet.Frameworks.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.53118",
+            "localPath": "NuGet.Frameworks.dll"
+          }
+        }
+      },
+      "NuGet.LibraryModel/8.0.0-rc.53118": {
+        "dependencies": {
+          "NuGet.Common": "8.0.0-rc.53118",
+          "NuGet.Versioning": "8.0.0-rc.53118"
+        },
+        "runtime": {
+          "lib/net10.0/NuGet.LibraryModel.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.53118",
+            "localPath": "NuGet.LibraryModel.dll"
+          }
+        }
+      },
+      "NuGet.Localization/8.0.0-rc.53118": {},
+      "NuGet.Packaging/8.0.0-rc.53118": {
+        "dependencies": {
+          "Newtonsoft.Json": "13.0.4",
+          "NuGet.Configuration": "8.0.0-rc.53118",
+          "NuGet.Versioning": "8.0.0-rc.53118",
+          "System.Security.Cryptography.Pkcs": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/NuGet.Packaging.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.53118",
+            "localPath": "NuGet.Packaging.dll"
+          }
+        }
+      },
+      "NuGet.ProjectModel/8.0.0-rc.53118": {
+        "dependencies": {
+          "NuGet.DependencyResolver.Core": "8.0.0-rc.53118"
+        },
+        "runtime": {
+          "lib/net10.0/NuGet.ProjectModel.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.53118",
+            "localPath": "NuGet.ProjectModel.dll"
+          }
+        }
+      },
+      "NuGet.Protocol/8.0.0-rc.53118": {
+        "dependencies": {
+          "NuGet.Packaging": "8.0.0-rc.53118"
+        },
+        "runtime": {
+          "lib/net10.0/NuGet.Protocol.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.53118",
+            "localPath": "NuGet.Protocol.dll"
+          }
+        }
+      },
+      "NuGet.Versioning/8.0.0-rc.53118": {
+        "runtime": {
+          "lib/net10.0/NuGet.Versioning.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.53118",
+            "localPath": "NuGet.Versioning.dll"
+          }
+        }
+      },
+      "OpenTelemetry/1.18.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.EnvironmentVariables": "11.0.0",
+          "Microsoft.Extensions.Logging.Configuration": "11.0.0",
+          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.18.0"
+        },
+        "runtime": {
+          "lib/net10.0/OpenTelemetry.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.18.0.2160",
+            "localPath": "OpenTelemetry.dll"
+          }
+        }
+      },
+      "OpenTelemetry.Api/1.18.0": {
+        "runtime": {
+          "lib/net10.0/OpenTelemetry.Api.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.18.0.2160",
+            "localPath": "OpenTelemetry.Api.dll"
+          }
+        }
+      },
+      "OpenTelemetry.Api.ProviderBuilderExtensions/1.18.0": {
+        "dependencies": {
+          "OpenTelemetry.Api": "1.18.0"
+        },
+        "runtime": {
+          "lib/net10.0/OpenTelemetry.Api.ProviderBuilderExtensions.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.18.0.2160",
+            "localPath": "OpenTelemetry.Api.ProviderBuilderExtensions.dll"
+          }
+        }
+      },
+      "OpenTelemetry.Exporter.InMemory/1.18.0": {
+        "dependencies": {
+          "OpenTelemetry": "1.18.0"
+        },
+        "runtime": {
+          "lib/net10.0/OpenTelemetry.Exporter.InMemory.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.18.0.2160",
+            "localPath": "OpenTelemetry.Exporter.InMemory.dll"
+          }
+        }
+      },
+      "OpenTelemetry.Exporter.OpenTelemetryProtocol/1.18.0": {
+        "dependencies": {
+          "OpenTelemetry": "1.18.0"
+        },
+        "runtime": {
+          "lib/net10.0/OpenTelemetry.Exporter.OpenTelemetryProtocol.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.18.0.2160",
+            "localPath": "OpenTelemetry.Exporter.OpenTelemetryProtocol.dll"
+          }
+        }
+      },
+      "OpenTelemetry.Extensions.Hosting/1.18.0": {
+        "dependencies": {
+          "OpenTelemetry": "1.18.0"
+        },
+        "runtime": {
+          "lib/net10.0/OpenTelemetry.Extensions.Hosting.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.18.0.2160",
+            "localPath": "OpenTelemetry.Extensions.Hosting.dll"
+          }
+        }
+      },
+      "OpenTelemetry.Instrumentation.Http/1.16.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0",
+          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.18.0"
+        },
+        "runtime": {
+          "lib/net10.0/OpenTelemetry.Instrumentation.Http.dll": {
+            "assemblyVersion": "1.16.0.1135",
+            "fileVersion": "1.16.0.1135",
+            "localPath": "OpenTelemetry.Instrumentation.Http.dll"
+          }
+        }
+      },
+      "OpenTelemetry.Instrumentation.Runtime/1.15.1": {
+        "dependencies": {
+          "OpenTelemetry.Api": "1.18.0"
+        },
+        "runtime": {
+          "lib/net10.0/OpenTelemetry.Instrumentation.Runtime.dll": {
+            "assemblyVersion": "1.15.1.1029",
+            "fileVersion": "1.15.1.1029",
+            "localPath": "OpenTelemetry.Instrumentation.Runtime.dll"
+          }
+        }
+      },
+      "OpenTelemetry.PersistentStorage.Abstractions/1.1.1": {
+        "runtime": {
+          "lib/net10.0/OpenTelemetry.PersistentStorage.Abstractions.dll": {
+            "assemblyVersion": "1.1.1.1228",
+            "fileVersion": "1.1.1.1228",
+            "localPath": "OpenTelemetry.PersistentStorage.Abstractions.dll"
+          }
+        }
+      },
+      "OpenTelemetry.PersistentStorage.FileSystem/1.1.1": {
+        "dependencies": {
+          "OpenTelemetry.PersistentStorage.Abstractions": "1.1.1"
+        },
+        "runtime": {
+          "lib/net10.0/OpenTelemetry.PersistentStorage.FileSystem.dll": {
+            "assemblyVersion": "1.1.1.1228",
+            "fileVersion": "1.1.1.1228",
+            "localPath": "OpenTelemetry.PersistentStorage.FileSystem.dll"
+          }
+        }
+      },
+      "Spectre.Console/0.54.0": {
+        "runtime": {
+          "lib/net10.0/Spectre.Console.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.54.0.0",
+            "localPath": "Spectre.Console.dll"
+          }
+        }
+      },
+      "System.ClientModel/1.16.0": {
+        "dependencies": {
+          "System.Memory.Data": "10.0.10"
+        },
+        "runtime": {
+          "lib/net10.0/System.ClientModel.dll": {
+            "assemblyVersion": "1.16.0.0",
+            "fileVersion": "1.1600.26.46705",
+            "localPath": "System.ClientModel.dll"
+          }
+        }
+      },
+      "System.CodeDom/11.0.0": {
+        "runtime": {
+          "lib/net11.0/System.CodeDom.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.CodeDom.dll"
+          }
+        }
+      },
+      "System.CommandLine/3.0.0": {
+        "runtime": {
+          "lib/net10.0/System.CommandLine.dll": {
+            "assemblyVersion": "3.0.0.0",
+            "fileVersion": "3.0.26.53018",
+            "localPath": "System.CommandLine.dll"
+          }
+        }
+      },
+      "System.Configuration.ConfigurationManager/11.0.0": {
+        "dependencies": {
+          "System.Diagnostics.EventLog": "11.0.0",
+          "System.Security.Cryptography.ProtectedData": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/System.Configuration.ConfigurationManager.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Configuration.ConfigurationManager.dll"
+          }
+        }
+      },
+      "System.Diagnostics.EventLog/11.0.0": {
+        "runtime": {
+          "lib/net11.0/System.Diagnostics.EventLog.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Diagnostics.EventLog.dll"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net11.0/System.Diagnostics.EventLog.Messages.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "runtimes/win/lib/net11.0/System.Diagnostics.EventLog.Messages.dll"
+          },
+          "runtimes/win/lib/net11.0/System.Diagnostics.EventLog.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "runtimes/win/lib/net11.0/System.Diagnostics.EventLog.dll"
+          }
+        }
+      },
+      "System.Formats.Nrbf/11.0.0": {
+        "runtime": {
+          "lib/net11.0/System.Formats.Nrbf.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Formats.Nrbf.dll"
+          }
+        }
+      },
+      "System.IO.Hashing/11.0.0": {
+        "runtime": {
+          "lib/net11.0/System.IO.Hashing.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.IO.Hashing.dll"
+          }
+        }
+      },
+      "System.Memory.Data/10.0.10": {
+        "runtime": {
+          "lib/net10.0/System.Memory.Data.dll": {
+            "assemblyVersion": "10.0.0.10",
+            "fileVersion": "10.0.1026.32716",
+            "localPath": "System.Memory.Data.dll"
+          }
+        }
+      },
+      "System.Reflection.MetadataLoadContext/11.0.0": {
+        "runtime": {
+          "lib/net11.0/System.Reflection.MetadataLoadContext.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Reflection.MetadataLoadContext.dll"
+          }
+        }
+      },
+      "System.Resources.Extensions/11.0.0": {
+        "dependencies": {
+          "System.Formats.Nrbf": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/System.Resources.Extensions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Resources.Extensions.dll"
+          }
+        }
+      },
+      "System.Security.Cryptography.Pkcs/11.0.0": {
+        "runtime": {
+          "lib/net11.0/System.Security.Cryptography.Pkcs.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Security.Cryptography.Pkcs.dll"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net11.0/System.Security.Cryptography.Pkcs.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "runtimes/win/lib/net11.0/System.Security.Cryptography.Pkcs.dll"
+          }
+        }
+      },
+      "System.Security.Cryptography.ProtectedData/11.0.0": {
+        "runtime": {
+          "lib/net11.0/System.Security.Cryptography.ProtectedData.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Security.Cryptography.ProtectedData.dll"
+          }
+        }
+      },
+      "System.Security.Cryptography.Xml/11.0.0": {
+        "dependencies": {
+          "System.Security.Cryptography.Pkcs": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/System.Security.Cryptography.Xml.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Security.Cryptography.Xml.dll"
+          }
+        }
+      },
+      "System.ServiceProcess.ServiceController/11.0.0": {
+        "dependencies": {
+          "System.Diagnostics.EventLog": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/System.ServiceProcess.ServiceController.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.ServiceProcess.ServiceController.dll"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net11.0/System.ServiceProcess.ServiceController.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "runtimes/win/lib/net11.0/System.ServiceProcess.ServiceController.dll"
+          }
+        }
+      },
+      "Microsoft.DotNet.Cli/11.0.100-rtm.26529.118": {
+        "dependencies": {
+          "Azure.Monitor.OpenTelemetry.Exporter": "1.10.0",
+          "Microsoft.AspNetCore.DeveloperCertificates.XPlat": "11.0.0-rtm.26529.118",
+          "Microsoft.Build": "18.12.2-1.26529.118",
+          "Microsoft.Deployment.DotNet.Releases": "2.0.0-preview.1.26529.118",
+          "Microsoft.DotNet.Cli.CommandLine": "11.0.100-rtm.26529.118",
+          "Microsoft.DotNet.Cli.Definitions": "11.0.100-rtm.26529.118",
+          "Microsoft.DotNet.Cli.Utils": "11.0.100-rtm.26529.118",
+          "Microsoft.DotNet.Configurer": "11.0.100-rtm.26529.118",
+          "Microsoft.DotNet.InternalAbstractions": "11.0.100-rtm.26529.118",
+          "Microsoft.DotNet.NativeWrapper": "11.0.100-rtm.26529.118",
+          "Microsoft.DotNet.TemplateLocator": "11.0.100-rtm.26529.118",
+          "Microsoft.Extensions.FileSystemGlobbing": "11.0.0",
+          "Microsoft.NET.HostModel": "11.0.0-rtm.26529.118",
+          "Microsoft.TemplateEngine.Cli": "11.0.100-rtm.26529.118",
+          "Microsoft.TemplateEngine.Orchestrator.RunnableProjects": "11.0.100",
+          "Microsoft.VisualStudio.SolutionPersistence": "1.0.52",
+          "Microsoft.Win32.Msi": "11.0.100-rtm.26529.118",
+          "NuGet.CommandLine.XPlat": "8.0.0-rc.53118",
+          "OpenTelemetry.Exporter.InMemory": "1.18.0",
+          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.18.0",
+          "OpenTelemetry.Instrumentation.Http": "1.16.0",
+          "OpenTelemetry.Instrumentation.Runtime": "1.15.1",
+          "Spectre.Console": "0.54.0",
+          "System.CommandLine": "3.0.0",
+          "System.CommandLine.StaticCompletions": "11.0.100-rtm.26529.118",
+          "System.ServiceProcess.ServiceController": "11.0.0"
+        },
+        "runtime": {
+          "dotnet.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.DotNet.Cli.CommandLine/11.0.100-rtm.26529.118": {
+        "dependencies": {
+          "System.CommandLine": "3.0.0",
+          "System.CommandLine.StaticCompletions": "11.0.100-rtm.26529.118"
+        },
+        "runtime": {
+          "Microsoft.DotNet.Cli.CommandLine.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.DotNet.Cli.CoreUtils/11.0.100-rtm.26529.118": {
+        "runtime": {
+          "Microsoft.DotNet.Cli.CoreUtils.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.DotNet.Cli.Definitions/11.0.100-rtm.26529.118": {
+        "dependencies": {
+          "Microsoft.DotNet.Cli.CommandLine": "11.0.100-rtm.26529.118",
+          "Microsoft.DotNet.Cli.CoreUtils": "11.0.100-rtm.26529.118",
+          "NuGet.Versioning": "8.0.0-rc.53118"
+        },
+        "runtime": {
+          "Microsoft.DotNet.Cli.Definitions.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.DotNet.Cli.Utils/11.0.100-rtm.26529.118": {
+        "dependencies": {
+          "Microsoft.DotNet.Cli.CoreUtils": "11.0.100-rtm.26529.118",
+          "Microsoft.Extensions.DependencyModel": "11.0.0",
+          "NuGet.Frameworks": "8.0.0-rc.53118",
+          "NuGet.Packaging": "8.0.0-rc.53118",
+          "NuGet.ProjectModel": "8.0.0-rc.53118",
+          "NuGet.Versioning": "8.0.0-rc.53118",
+          "System.CommandLine": "3.0.0",
+          "System.IO.Hashing": "11.0.0"
+        },
+        "runtime": {
+          "Microsoft.DotNet.Cli.Utils.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.DotNet.Configurer/11.0.100-rtm.26529.118": {
+        "dependencies": {
+          "Microsoft.DotNet.Cli.Utils": "11.0.100-rtm.26529.118",
+          "Microsoft.DotNet.InternalAbstractions": "11.0.100-rtm.26529.118",
+          "NuGet.Common": "8.0.0-rc.53118",
+          "NuGet.Configuration": "8.0.0-rc.53118"
+        },
+        "runtime": {
+          "Microsoft.DotNet.Configurer.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.DotNet.InternalAbstractions/11.0.100-rtm.26529.118": {
+        "runtime": {
+          "Microsoft.DotNet.InternalAbstractions.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.DotNet.NativeWrapper/11.0.100-rtm.26529.118": {
+        "dependencies": {
+          "Microsoft.Deployment.DotNet.Releases": "2.0.0-preview.1.26529.118",
+          "NuGet.Versioning": "8.0.0-rc.53118"
+        },
+        "runtime": {
+          "Microsoft.DotNet.NativeWrapper.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.DotNet.ProjectTools/11.0.100-rtm.26529.118": {
+        "dependencies": {
+          "Microsoft.Build": "18.12.2-1.26529.118",
+          "Microsoft.CodeAnalysis.CSharp": "5.12.0-1.26529.118"
+        },
+        "runtime": {
+          "Microsoft.DotNet.ProjectTools.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.DotNet.TemplateLocator/11.0.100-rtm.26529.118": {
+        "runtime": {
+          "Microsoft.DotNet.TemplateLocator.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.NET.Sdk.WorkloadManifestReader/11.0.100-rtm.26529.118": {
+        "dependencies": {
+          "Microsoft.Deployment.DotNet.Releases": "2.0.0-preview.1.26529.118"
+        },
+        "runtime": {
+          "Microsoft.NET.Sdk.WorkloadManifestReader.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.NET.Sdk.WorkloadMSBuildSdkResolver/11.0.100-rtm.26529.118": {
+        "dependencies": {
+          "Microsoft.DotNet.Cli.Utils": "11.0.100-rtm.26529.118",
+          "Microsoft.DotNet.NativeWrapper": "11.0.100-rtm.26529.118",
+          "Microsoft.NET.Sdk.WorkloadManifestReader": "11.0.100-rtm.26529.118"
+        },
+        "runtime": {
+          "Microsoft.NET.Sdk.WorkloadMSBuildSdkResolver.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.TemplateEngine.Abstractions/11.0.100": {
+        "runtime": {
+          "Microsoft.TemplateEngine.Abstractions.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.TemplateEngine.Cli/11.0.100-rtm.26529.118": {
+        "dependencies": {
+          "Microsoft.DotNet.Cli.CommandLine": "11.0.100-rtm.26529.118",
+          "Microsoft.DotNet.Cli.Definitions": "11.0.100-rtm.26529.118",
+          "Microsoft.DotNet.Cli.Utils": "11.0.100-rtm.26529.118",
+          "Microsoft.DotNet.Configurer": "11.0.100-rtm.26529.118",
+          "Microsoft.DotNet.ProjectTools": "11.0.100-rtm.26529.118",
+          "Microsoft.Extensions.Logging.Console": "11.0.0",
+          "Microsoft.TemplateEngine.Edge": "11.0.100",
+          "Microsoft.TemplateSearch.Common": "11.0.100",
+          "System.CommandLine": "3.0.0"
+        },
+        "runtime": {
+          "Microsoft.TemplateEngine.Cli.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.TemplateEngine.Core/11.0.100": {
+        "dependencies": {
+          "Microsoft.TemplateEngine.Abstractions": "11.0.100",
+          "Microsoft.TemplateEngine.Core.Contracts": "11.0.100",
+          "Microsoft.TemplateEngine.Utils": "11.0.100"
+        },
+        "runtime": {
+          "Microsoft.TemplateEngine.Core.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.TemplateEngine.Core.Contracts/11.0.100": {
+        "dependencies": {
+          "Microsoft.TemplateEngine.Abstractions": "11.0.100"
+        },
+        "runtime": {
+          "Microsoft.TemplateEngine.Core.Contracts.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.TemplateEngine.Edge/11.0.100": {
+        "dependencies": {
+          "Microsoft.TemplateEngine.Abstractions": "11.0.100",
+          "Microsoft.TemplateEngine.Utils": "11.0.100",
+          "NuGet.Configuration": "8.0.0-rc.53118",
+          "NuGet.Credentials": "8.0.0-rc.53118",
+          "NuGet.Protocol": "8.0.0-rc.53118"
+        },
+        "runtime": {
+          "Microsoft.TemplateEngine.Edge.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.TemplateEngine.Orchestrator.RunnableProjects/11.0.100": {
+        "dependencies": {
+          "Microsoft.TemplateEngine.Core": "11.0.100",
+          "Microsoft.TemplateEngine.Core.Contracts": "11.0.100"
+        },
+        "runtime": {
+          "Microsoft.TemplateEngine.Orchestrator.RunnableProjects.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.TemplateEngine.Utils/11.0.100": {
+        "dependencies": {
+          "Microsoft.TemplateEngine.Abstractions": "11.0.100"
+        },
+        "runtime": {
+          "Microsoft.TemplateEngine.Utils.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.TemplateSearch.Common/11.0.100": {
+        "dependencies": {
+          "Microsoft.TemplateEngine.Abstractions": "11.0.100"
+        },
+        "runtime": {
+          "Microsoft.TemplateSearch.Common.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "Microsoft.Win32.Msi/11.0.100-rtm.26529.118": {
+        "runtime": {
+          "Microsoft.Win32.Msi.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "System.CommandLine.StaticCompletions/11.0.100-rtm.26529.118": {
+        "dependencies": {
+          "System.CommandLine": "3.0.0"
+        },
+        "runtime": {
+          "System.CommandLine.StaticCompletions.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "tool_msbuild/11.0.100-rtm.26529.118": {
+        "dependencies": {
+          "Microsoft.Build": "18.12.2-1.26529.118",
+          "Microsoft.Build.Framework": "18.12.2-1.26529.118",
+          "Microsoft.Build.Localization": "18.12.2-1.26529.118",
+          "Microsoft.Build.Tasks.Core": "18.12.2-1.26529.118",
+          "Microsoft.Build.Utilities.Core": "18.12.2-1.26529.118",
+          "Microsoft.NET.StringTools": "18.12.2-1.26529.118",
+          "System.Resources.Extensions": "11.0.0"
+        },
+        "runtime": {}
+      },
+      "tool_nuget/11.0.100-rtm.26529.118": {
+        "dependencies": {
+          "NuGet.CommandLine.XPlat": "8.0.0-rc.53118"
+        },
+        "runtime": {}
+      },
+      "dotnet/11.0.100.0": {
+        "runtime": {
+          "dotnet.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "MSBuild/15.1.0.0": {
+        "runtime": {
+          "MSBuild.dll": {
+            "assemblyVersion": "15.1.0.0",
+            "fileVersion": "18.12.2.53018"
+          }
+        }
+      },
+      "Microsoft.DotNet.SdkResolver/11.0.100.0": {
+        "runtime": {
+          "Microsoft.DotNet.SdkResolver.dll": {
+            "assemblyVersion": "11.0.100.0",
+            "fileVersion": "11.1.26.53018"
+          }
+        }
+      },
+      "dotnet.deps.json/11.0.100": {
+        "dependencies": {
+          "Microsoft.Build": "18.12.2-1.26529.118",
+          "Microsoft.Build.Framework": "18.12.2-1.26529.118",
+          "Microsoft.Build.NuGetSdkResolver": "8.0.0-rc.53118",
+          "Microsoft.Build.Tasks.Core": "18.12.2-1.26529.118",
+          "Microsoft.Build.Utilities.Core": "18.12.2-1.26529.118",
+          "Microsoft.DotNet.Cli": "11.0.100-rtm.26529.118",
+          "Microsoft.NET.Sdk.WorkloadMSBuildSdkResolver": "11.0.100-rtm.26529.118",
+          "Microsoft.NET.StringTools": "18.12.2-1.26529.118",
+          "Microsoft.TestPlatform.Build": "18.12.0-hotfix-26529-118",
+          "NuGet.Build.Tasks": "8.0.0-rc.53118",
+          "NuGet.Build.Tasks.Console": "8.0.0-rc.53118",
+          "NuGet.Common": "8.0.0-rc.53118",
+          "NuGet.Localization": "8.0.0-rc.53118",
+          "NuGet.ProjectModel": "8.0.0-rc.53118",
+          "System.CodeDom": "11.0.0",
+          "System.Resources.Extensions": "11.0.0",
+          "System.Security.Cryptography.ProtectedData": "11.0.0",
+          "tool_msbuild": "11.0.100-rtm.26529.118",
+          "tool_nuget": "11.0.100-rtm.26529.118",
+          "dotnet": "11.0.100.0"
+        },
+        "runtime": {}
+      }
+    }
+  },
+  "libraries": {
+    "Azure.Core/1.63.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5egODg5yWcRV0kkAv22jQL7YmsfupX7intDYbxZMu8giASSQVfG5\u002BmwC\u002BBdJOWvhFT1Y\u002B9KzuvbUGqAVEBzsfw==",
+      "path": "azure.core/1.63.0",
+      "hashPath": "azure.core.1.63.0.nupkg.sha512"
+    },
+    "Azure.Monitor.OpenTelemetry.Exporter/1.10.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-39Vc71fy1KYqU70j3sbGOqUU6wT5/eKskEuoW8R\u002BH\u002BJ\u002BsrIyCewN6ooMTj\u002B6lU4yFpJ0x5da2jx1GK9h48g6iw==",
+      "path": "azure.monitor.opentelemetry.exporter/1.10.0",
+      "hashPath": "azure.monitor.opentelemetry.exporter.1.10.0.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.DeveloperCertificates.XPlat/11.0.0-rtm.26529.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tUSxShluQxPGl0dIhL7Y1GpmNI93Dv/BIjHebOTH85tR\u002BYDOt21qIpqZ9h5nr614G7EN8q5ZyDhOT/2fJcFrfA==",
+      "path": "microsoft.aspnetcore.developercertificates.xplat/11.0.0-rtm.26529.118",
+      "hashPath": "microsoft.aspnetcore.developercertificates.xplat.11.0.0-rtm.26529.118.nupkg.sha512"
+    },
+    "Microsoft.Bcl.AsyncInterfaces/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ak\u002BdRtB/QVQe5Vh7gkVDhPiZRRAqCDyF6g14I4sfjOO7bk8zOcsbn7vV6beXr02RcJsLpCQh2q3LPi7sqPxFzw==",
+      "path": "microsoft.bcl.asyncinterfaces/11.0.0",
+      "hashPath": "microsoft.bcl.asyncinterfaces.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Build/18.12.2-1.26529.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zFUvxUdHx7yoU5h1X299zwM29\u002BZd4aaO4c7Z\u002BY2Ano23GqvMdk5N9cZxFqIGjnts\u002BM1i402X0\u002Be0aJaQTyFRQQ==",
+      "path": "microsoft.build/18.12.2-1.26529.118",
+      "hashPath": "microsoft.build.18.12.2-1.26529.118.nupkg.sha512"
+    },
+    "Microsoft.Build.Framework/18.12.2-1.26529.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-43QIwRqCOSokK3K94Z4jhc350kzHJH3pO7TCzBP3TXVGSF78BzWlzg51iRADFXKwbUBqwkl5RRVgF//TN5tm4A==",
+      "path": "microsoft.build.framework/18.12.2-1.26529.118",
+      "hashPath": "microsoft.build.framework.18.12.2-1.26529.118.nupkg.sha512"
+    },
+    "Microsoft.Build.Localization/18.12.2-1.26529.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kpwY5PegFB0PojRkeyOaPjaJYAFlk1kvNIllczK/xVM4vI8Kd84NNujwKzZujrAJr6tu0mWleHt2SLU728kezQ==",
+      "path": "microsoft.build.localization/18.12.2-1.26529.118",
+      "hashPath": "microsoft.build.localization.18.12.2-1.26529.118.nupkg.sha512"
+    },
+    "Microsoft.Build.NuGetSdkResolver/8.0.0-rc.53118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hcnvrAooc\u002B0IP9/cDmOjUWvDj19bUWoSX43TD0NSjiBm0LReU/6b6Bktti5CySs7zLn30LszDpW9gy50JgO9CQ==",
+      "path": "microsoft.build.nugetsdkresolver/8.0.0-rc.53118",
+      "hashPath": "microsoft.build.nugetsdkresolver.8.0.0-rc.53118.nupkg.sha512"
+    },
+    "Microsoft.Build.Tasks.Core/18.12.2-1.26529.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-P/Ff0xamXI2HjFfmhrxNU2xDSdByMMpIToUMBvvAA6XHJORqNHOfiUv3OfRM\u002BNHyVRwIHzYFEMQa4T9oLqrieg==",
+      "path": "microsoft.build.tasks.core/18.12.2-1.26529.118",
+      "hashPath": "microsoft.build.tasks.core.18.12.2-1.26529.118.nupkg.sha512"
+    },
+    "Microsoft.Build.Utilities.Core/18.12.2-1.26529.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aZJDxSKDOMwR\u002Bw60FE\u002BSeom9R4lGFspovnlG9gDMiNoFxz0/vOwmzdRP4FYVbEaMzM4TIuwWctN5Mdpi2woggQ==",
+      "path": "microsoft.build.utilities.core/18.12.2-1.26529.118",
+      "hashPath": "microsoft.build.utilities.core.18.12.2-1.26529.118.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.Common/5.12.0-1.26529.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ShQO7NKe\u002B8tQYxoKjWVU4DTihpFqt1q6K\u002BNbtEZiST0Gep7uQ3tqRVZ\u002BPcsa8\u002Bv0whWCZ3rJgmTrV\u002BmWdEhOyA==",
+      "path": "microsoft.codeanalysis.common/5.12.0-1.26529.118",
+      "hashPath": "microsoft.codeanalysis.common.5.12.0-1.26529.118.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.CSharp/5.12.0-1.26529.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NtVqcGFVCHIlfYEfvPSPijlJrMJ6g3PN66wdKytSYsjTBXAeYajdPilMRpub0i9A\u002Bi/QIP3KY8m04FA3AFu3WA==",
+      "path": "microsoft.codeanalysis.csharp/5.12.0-1.26529.118",
+      "hashPath": "microsoft.codeanalysis.csharp.5.12.0-1.26529.118.nupkg.sha512"
+    },
+    "Microsoft.Deployment.DotNet.Releases/2.0.0-preview.1.26529.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0q12CYOJ9lkuPmZ99DkiNjKlhy9Z3xf/d0sMgBLb\u002BZYGNrY6gJCN08Lbb9VpT/E7M8mHZjaBj\u002B/9AIwzZmfjvA==",
+      "path": "microsoft.deployment.dotnet.releases/2.0.0-preview.1.26529.118",
+      "hashPath": "microsoft.deployment.dotnet.releases.2.0.0-preview.1.26529.118.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qWaW\u002BTlmm\u002BHjDLbFznTq4z/ZfVQ4GfxUcRrOfleuNuBV1ieXX9OZMAenV1vJeAMovUnKkkyJ7fbPp8V/MRwJLg==",
+      "path": "microsoft.extensions.configuration/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Binder/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tuJPtZVfH8cR\u002BdYS0rnxMXc6nSiuUWqoedW8rzB5jeswu/Nu6oqMxmvSL1bfbPl5\u002BwpgZ4axGGloC6QrmxkWBQ==",
+      "path": "microsoft.extensions.configuration.binder/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.binder.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.EnvironmentVariables/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fNWB1Viv6Ta3uwpUwzuuogmXJrReYBFLzAO4woJGG0mgVo2wgl6NL68KPWmvYvm2g\u002BFoD0saTNIPJiyGNEZP4Q==",
+      "path": "microsoft.extensions.configuration.environmentvariables/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.environmentvariables.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-FJzQ6NmW6BaiK/P\u002BbfOMzT4B0iE/lmQA\u002B2\u002BFodraCPWG0AocsHF/9TI9j/ShxoPmnliXk88sb7xpbfdNjcCTTg==",
+      "path": "microsoft.extensions.dependencyinjection/11.0.0",
+      "hashPath": "microsoft.extensions.dependencyinjection.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyModel/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-GS5TcRxJyFAGudeUdjS7Ctzj8E4cLUKKy91XHJ9JUnClDV\u002BkpsI8dCqeOZ6kR4pvevIzywIz35MQ\u002B6auEXbgMA==",
+      "path": "microsoft.extensions.dependencymodel/11.0.0",
+      "hashPath": "microsoft.extensions.dependencymodel.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileSystemGlobbing/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rLjNgdVZHj/\u002Bq2FfMt3lLfGKLgt6GxcfRnjdT\u002BeFT1/78pyWZFFeiTy83WtLupP3K\u002BS9aT0TJQqbOQjT6WxPxg==",
+      "path": "microsoft.extensions.filesystemglobbing/11.0.0",
+      "hashPath": "microsoft.extensions.filesystemglobbing.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-EN/f1U\u002B8VHEvEPklohX\u002BW5pdRRVHyMyS6f6M1vxGOK5FwDMVXUwRp8gbvn2i6ag8EgMC1tdUmZOcM1KMEVKdFA==",
+      "path": "microsoft.extensions.logging/11.0.0",
+      "hashPath": "microsoft.extensions.logging.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Configuration/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-31P4HtQOUV63mVWOBtW8zcF4xw0ubhj7IyCxz1a9diaDYUic4m7KqF\u002BLXW47el6PvxMOCWUHzpdGlg47t024KQ==",
+      "path": "microsoft.extensions.logging.configuration/11.0.0",
+      "hashPath": "microsoft.extensions.logging.configuration.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Console/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rejDknZHgpqRAFGNc5\u002BRDiCVwcrtLWJLMb8PCip1\u002ByxMYBdeUkVvfmih3Q8Oh8O0PMU5ESnsxXetHVYH6ZlOlw==",
+      "path": "microsoft.extensions.logging.console/11.0.0",
+      "hashPath": "microsoft.extensions.logging.console.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Options.ConfigurationExtensions/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XOV5lMTEueaMO/eG9MyrpIUoZuh3UG7LFzvVb/8Dx2TyQmuoBtw4TLyC2waDJnSuj\u002BjYKPeC13Hqquxnvd7UpQ==",
+      "path": "microsoft.extensions.options.configurationextensions/11.0.0",
+      "hashPath": "microsoft.extensions.options.configurationextensions.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Identity.Client/4.90.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oc5A0jmu083T3OW1JVYMrM1rekIL8SkBRB/byMMQjFuYlRZsMh3wDeCwwrz9sGI6XlP5BIqO7XWgjPpF3reF5A==",
+      "path": "microsoft.identity.client/4.90.0",
+      "hashPath": "microsoft.identity.client.4.90.0.nupkg.sha512"
+    },
+    "Microsoft.Identity.Client.Extensions.Msal/4.90.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/L7b\u002BfNF\u002BITSw3SPlbgE7ax2MqVg/a60kHsDooKUbjYDdX88COTTwE20qRPT84fykehBTSmP7LSxh6b5hwIEOw==",
+      "path": "microsoft.identity.client.extensions.msal/4.90.0",
+      "hashPath": "microsoft.identity.client.extensions.msal.4.90.0.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Abstractions/8.14.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-iwbCpSjD3ehfTwBhtSNEtKPK0ICun6ov7Ibx6ISNA9bfwIyzI2Siwyi9eJFCJBwxowK9xcA1mj\u002BjBWiigeqgcQ==",
+      "path": "microsoft.identitymodel.abstractions/8.14.0",
+      "hashPath": "microsoft.identitymodel.abstractions.8.14.0.nupkg.sha512"
+    },
+    "Microsoft.NET.HostModel/11.0.0-rtm.26529.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aV/pQVVF4egX05RGgNtnWIXAEIotKlyyd4zJL7GD2nTlKx5NPqECwXkjXv/ee8F0qAOjG0BODrp87y09bko5gQ==",
+      "path": "microsoft.net.hostmodel/11.0.0-rtm.26529.118",
+      "hashPath": "microsoft.net.hostmodel.11.0.0-rtm.26529.118.nupkg.sha512"
+    },
+    "Microsoft.NET.StringTools/18.12.2-1.26529.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-cXvq8RG3EQasYipWg5vxgEuhY9MOyTGrrscdAF1g7ErySsUJjqzW2sAzVb2hRq/TMx2y/P\u002BPzKUc4Kriy\u002B5pnw==",
+      "path": "microsoft.net.stringtools/18.12.2-1.26529.118",
+      "hashPath": "microsoft.net.stringtools.18.12.2-1.26529.118.nupkg.sha512"
+    },
+    "Microsoft.TestPlatform.Build/18.12.0-hotfix-26529-118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-q8k1sZuzYUFVd9oUR/68ryzj/xYkxGpcwaSZ\u002B80GPYq\u002BB66hI7xFrpSe0M4rZPriRYIt9R7Tb1YmIQZJBnS4qw==",
+      "path": "microsoft.testplatform.build/18.12.0-hotfix-26529-118",
+      "hashPath": "microsoft.testplatform.build.18.12.0-hotfix-26529-118.nupkg.sha512"
+    },
+    "Microsoft.VisualStudio.SolutionPersistence/1.0.52": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oNv2JtYXhpdJrX63nibx1JT3uCESOBQ1LAk7Dtz/sr0\u002BlaW0KRM6eKp4CZ3MHDR2siIkKsY8MmUkeP5DKkQQ5w==",
+      "path": "microsoft.visualstudio.solutionpersistence/1.0.52",
+      "hashPath": "microsoft.visualstudio.solutionpersistence.1.0.52.nupkg.sha512"
+    },
+    "Newtonsoft.Json/13.0.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pdgNNMai3zv51W5aq268sujXUyx7SNdE2bj1wZcWjAQrKMFZV260lbqYop1d2GM67JI1huLRwxo9ZqnfF/lC6A==",
+      "path": "newtonsoft.json/13.0.4",
+      "hashPath": "newtonsoft.json.13.0.4.nupkg.sha512"
+    },
+    "NuGet.Build.Tasks/8.0.0-rc.53118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-V9WAFnV7Mu\u002BLBiMUL1SWTLA7Z45VX/yntUUe\u002BdXrEoGHsFhIHkHmM7q7w6EFvOcE0ZOy/vczvMRKYHf02ksTDg==",
+      "path": "nuget.build.tasks/8.0.0-rc.53118",
+      "hashPath": "nuget.build.tasks.8.0.0-rc.53118.nupkg.sha512"
+    },
+    "NuGet.Build.Tasks.Console/8.0.0-rc.53118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7iMoE9Q8epK6t/5IcuQ0dIwKOljstGNvikh3bNUWsVbZR0cC0n4o9Po0P2PP8CniIWCuMdAQZmJc3RQl7AEA0g==",
+      "path": "nuget.build.tasks.console/8.0.0-rc.53118",
+      "hashPath": "nuget.build.tasks.console.8.0.0-rc.53118.nupkg.sha512"
+    },
+    "NuGet.Build.Tasks.Pack/8.0.0-rc.53118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CZZMljQugjdBucjtn3OOxnTb0U5U2uzwoGK57dwuZfLyrDPgxmgdFY2KS9ojaPt1sJprokUclnJEjRbUUrhv2A==",
+      "path": "nuget.build.tasks.pack/8.0.0-rc.53118",
+      "hashPath": "nuget.build.tasks.pack.8.0.0-rc.53118.nupkg.sha512"
+    },
+    "NuGet.CommandLine.XPlat/8.0.0-rc.53118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OxoxNdDbq6h/\u002BDq6a4gpQRUbkbcIp748YwMZSRtwSkZ8oQn4s1qMcXJiD/h1PJyaKXxQlVXxhsUCSzG8RGMP\u002Bw==",
+      "path": "nuget.commandline.xplat/8.0.0-rc.53118",
+      "hashPath": "nuget.commandline.xplat.8.0.0-rc.53118.nupkg.sha512"
+    },
+    "NuGet.Commands/8.0.0-rc.53118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vxXCh/uYlfO/2G7dxKqIChipicadad/BU51lyccdCIu1pJfOH4H\u002Bf4GDlyfeLrZ/a3XGjfBgep8MBzRLwa4F6g==",
+      "path": "nuget.commands/8.0.0-rc.53118",
+      "hashPath": "nuget.commands.8.0.0-rc.53118.nupkg.sha512"
+    },
+    "NuGet.Common/8.0.0-rc.53118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XgC9P\u002B5s9G5srjiX4SC6ghuZp1KRLTwc/OrpX1\u002B3g7w7tkCiK48orfxLRLf43J9aWLD/YpQzpnLulp4VChK0gg==",
+      "path": "nuget.common/8.0.0-rc.53118",
+      "hashPath": "nuget.common.8.0.0-rc.53118.nupkg.sha512"
+    },
+    "NuGet.Configuration/8.0.0-rc.53118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-V5Mw4Gneuyc14eWLB3\u002BGitd/vSI5bTOBHTyg6RTpDpGeioPQnkhCRwFbnc\u002BCdnt0h\u002BoXOMflaE1jQW1A9McXGA==",
+      "path": "nuget.configuration/8.0.0-rc.53118",
+      "hashPath": "nuget.configuration.8.0.0-rc.53118.nupkg.sha512"
+    },
+    "NuGet.Credentials/8.0.0-rc.53118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-b4EpPPW/8x7VvI1\u002Br0vk6Bsa9nfPUobAOaFQX2\u002BsQDaeRxtpCLZgRKO5bDztAeqEJf0O95AHKMzUk2LPG/3ePQ==",
+      "path": "nuget.credentials/8.0.0-rc.53118",
+      "hashPath": "nuget.credentials.8.0.0-rc.53118.nupkg.sha512"
+    },
+    "NuGet.DependencyResolver.Core/8.0.0-rc.53118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nVmCIS5NpGgnGs1QS65Uqbnhwy8rvMiKzVWrRcN0A7pKQxg4f1FGRwRiRjmSmkP5MUXCfSOdL1HmtlejnBLGLw==",
+      "path": "nuget.dependencyresolver.core/8.0.0-rc.53118",
+      "hashPath": "nuget.dependencyresolver.core.8.0.0-rc.53118.nupkg.sha512"
+    },
+    "NuGet.Frameworks/8.0.0-rc.53118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-m8gl6rHzYt\u002BnSqqHMzGhq46SLnkcBsCIEd6GTlJecL3F3ezYIaIhlA\u002Ba3fwCt1mCTLHX\u002BHrw\u002BOLx109w9t4zGA==",
+      "path": "nuget.frameworks/8.0.0-rc.53118",
+      "hashPath": "nuget.frameworks.8.0.0-rc.53118.nupkg.sha512"
+    },
+    "NuGet.LibraryModel/8.0.0-rc.53118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ODZumUqnVxKiHrHW1PoFMEAvsKfzjivVZ8sjpcppCvJYkPHgUR/Qmhv1Sr2yU0/yd3yVfZVt4yhBPqzG4P1\u002BoQ==",
+      "path": "nuget.librarymodel/8.0.0-rc.53118",
+      "hashPath": "nuget.librarymodel.8.0.0-rc.53118.nupkg.sha512"
+    },
+    "NuGet.Localization/8.0.0-rc.53118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7oAcuW2sWouvAEpJeuhf0KbHlCUaeX0K/0\u002BORZpfilS6ckwh\u002BhrmARL6EWgnoT\u002BfSkg743sWMPpwt\u002BmbgcARfQ==",
+      "path": "nuget.localization/8.0.0-rc.53118",
+      "hashPath": "nuget.localization.8.0.0-rc.53118.nupkg.sha512"
+    },
+    "NuGet.Packaging/8.0.0-rc.53118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VeWjvQPOCKLtZlxL5QDrX20uGfsZyvkivndYpDD0r2I7\u002Bj1FoRosjNVgKrm\u002BGXTdliCX\u002B2DAdsXxu/5wPxNtYQ==",
+      "path": "nuget.packaging/8.0.0-rc.53118",
+      "hashPath": "nuget.packaging.8.0.0-rc.53118.nupkg.sha512"
+    },
+    "NuGet.ProjectModel/8.0.0-rc.53118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-RH6/khbUb5t7VXjmfObhwdglddKlUSrGpiRZ7rxBdcb8xmpCv92EBNoq95fu9oLjfaDxmt6PbY3TJTfV\u002B4j9Ww==",
+      "path": "nuget.projectmodel/8.0.0-rc.53118",
+      "hashPath": "nuget.projectmodel.8.0.0-rc.53118.nupkg.sha512"
+    },
+    "NuGet.Protocol/8.0.0-rc.53118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SuicQoJgi/srbyV2TaB0fMb5aXbDZQ4JYJEpBlI4/jASEHiUc6IRKgfMVNXRtov1HXAgLeKc8aWJWiNYMukJAg==",
+      "path": "nuget.protocol/8.0.0-rc.53118",
+      "hashPath": "nuget.protocol.8.0.0-rc.53118.nupkg.sha512"
+    },
+    "NuGet.Versioning/8.0.0-rc.53118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-edxEIGhaSfg5fz9vGiOPR6UpuSl9wPR/z9KhecxR05zbaV9l7ZKFS78jSGl8\u002BvUhVZ4WYxalCiqrysnwkVEcnw==",
+      "path": "nuget.versioning/8.0.0-rc.53118",
+      "hashPath": "nuget.versioning.8.0.0-rc.53118.nupkg.sha512"
+    },
+    "OpenTelemetry/1.18.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-13AKxycK\u002BolOLe061MjliPTNBR/DUkjyRr0b9zwUhKyMjFS8lXS7G31R85rkbM55up2YFmdykWdAw2giBDJpiQ==",
+      "path": "opentelemetry/1.18.0",
+      "hashPath": "opentelemetry.1.18.0.nupkg.sha512"
+    },
+    "OpenTelemetry.Api/1.18.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Dhzm5oughIY9EWckt2J1yXcEbXpki5WCL2q7prJoYxzH6C7jdkfGtPMTkUVZZ4AhjJKzQnlC\u002BkLSIlmIVwC4Vw==",
+      "path": "opentelemetry.api/1.18.0",
+      "hashPath": "opentelemetry.api.1.18.0.nupkg.sha512"
+    },
+    "OpenTelemetry.Api.ProviderBuilderExtensions/1.18.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-io6A6PJFp3vIObRGf6oPjdHsdglkinXt/0SpTDJHrVnsLxUtOzwh/QwTsnhBJ43wJ6QcGMkyNzsSSY8XEB1Q5Q==",
+      "path": "opentelemetry.api.providerbuilderextensions/1.18.0",
+      "hashPath": "opentelemetry.api.providerbuilderextensions.1.18.0.nupkg.sha512"
+    },
+    "OpenTelemetry.Exporter.InMemory/1.18.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZOdDyDwE0cCED5LDicejJZekyO0p7\u002BvsVSnAVa5GdtFg8A/wZyG3pr44Kd/j6nj6NHUQRqXx1DIDXnaPcSVIlg==",
+      "path": "opentelemetry.exporter.inmemory/1.18.0",
+      "hashPath": "opentelemetry.exporter.inmemory.1.18.0.nupkg.sha512"
+    },
+    "OpenTelemetry.Exporter.OpenTelemetryProtocol/1.18.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Et3WAviooKGObZjUZN8d6eTsdJs1YM3ZoN\u002BKlWSAHksTmHG1nyGi9XGo2wb0fkFMWK0g80FOPdR1njg52Dm\u002Baw==",
+      "path": "opentelemetry.exporter.opentelemetryprotocol/1.18.0",
+      "hashPath": "opentelemetry.exporter.opentelemetryprotocol.1.18.0.nupkg.sha512"
+    },
+    "OpenTelemetry.Extensions.Hosting/1.18.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-u\u002BJMA82H65MKwMvd2qUpL8C2qE4Jux2nvX9hmy036UK/Apv2YyIRYCttF/vlX6nMPcAKI8BXkscmL4QG3C69fw==",
+      "path": "opentelemetry.extensions.hosting/1.18.0",
+      "hashPath": "opentelemetry.extensions.hosting.1.18.0.nupkg.sha512"
+    },
+    "OpenTelemetry.Instrumentation.Http/1.16.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-\u002BSz3lfvMXwWE8s/sMruHCDlO/\u002BcArFVc6oBg1tCb70BKlL9FCC7uK4Ar2/VP9Hhwvs\u002BUwaW1vGzE/uiByVHXiA==",
+      "path": "opentelemetry.instrumentation.http/1.16.0",
+      "hashPath": "opentelemetry.instrumentation.http.1.16.0.nupkg.sha512"
+    },
+    "OpenTelemetry.Instrumentation.Runtime/1.15.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-cpPwlUT5HXcLGPaIgsbSy0W9eFYAPGVbTP1p8/uyQ4Osvf5BJuPpEXE7crL09SmEd44r0DGNKDtsqxaAz0HxQw==",
+      "path": "opentelemetry.instrumentation.runtime/1.15.1",
+      "hashPath": "opentelemetry.instrumentation.runtime.1.15.1.nupkg.sha512"
+    },
+    "OpenTelemetry.PersistentStorage.Abstractions/1.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tsZtLJZZNYf7HIZZGm/DcYdQWKye0shFoekx59TkSkmXPB0u8bUXJZMYsdDIId\u002BnyXcwTFdBlv5z0SQHOp\u002BXxg==",
+      "path": "opentelemetry.persistentstorage.abstractions/1.1.1",
+      "hashPath": "opentelemetry.persistentstorage.abstractions.1.1.1.nupkg.sha512"
+    },
+    "OpenTelemetry.PersistentStorage.FileSystem/1.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-f66\u002BdhmMQgs4uYN\u002BIbssgGRiINyw639CPWIPHt0\u002B92Jq/VewNm7uZ/sSxQpWVorY/rmvDxfNqL1vzLebfZcczw==",
+      "path": "opentelemetry.persistentstorage.filesystem/1.1.1",
+      "hashPath": "opentelemetry.persistentstorage.filesystem.1.1.1.nupkg.sha512"
+    },
+    "Spectre.Console/0.54.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-StDXCFayfy0yB1xzUHT2tgEpV1/HFTiS4JgsAQS49EYTfMixSwwucaQs/bIOCwXjWwIQTMuxjUIxcB5XsJkFJA==",
+      "path": "spectre.console/0.54.0",
+      "hashPath": "spectre.console.0.54.0.nupkg.sha512"
+    },
+    "System.ClientModel/1.16.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vLljZON\u002B8lXDUtsPP8uwsPvsBSQaUHhh8NvB\u002BD9TQsXu5n622RLtuLyZAcyIFc98b8ixrwD0AhzUQhtg2NwJnQ==",
+      "path": "system.clientmodel/1.16.0",
+      "hashPath": "system.clientmodel.1.16.0.nupkg.sha512"
+    },
+    "System.CodeDom/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dSZ1EOr4aCd6SO7KTzXXCaSBf/t5D/9sWrdrpsQ2M8akM3knLfv9KeOLYRM4riS8J6HnITY9MZkdBPyqa3TuFA==",
+      "path": "system.codedom/11.0.0",
+      "hashPath": "system.codedom.11.0.0.nupkg.sha512"
+    },
+    "System.CommandLine/3.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yFbxTBWQtwP6nl4VL6xsTH/H9SEANrj89UbzzxVNVBakuZrT5VQa5n7lk3NG4UuBiCMMw8AjjUz3K5YRAgSzLg==",
+      "path": "system.commandline/3.0.0",
+      "hashPath": "system.commandline.3.0.0.nupkg.sha512"
+    },
+    "System.Configuration.ConfigurationManager/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/wCdyoVdn6Tm\u002BKkkEkPKkZ2UeHjwDzyeJH4x2i6uU\u002BPBzXTYM21Tny3B4PhPUxz8Fm2HyJUo92ImeyTt3SLMHw==",
+      "path": "system.configuration.configurationmanager/11.0.0",
+      "hashPath": "system.configuration.configurationmanager.11.0.0.nupkg.sha512"
+    },
+    "System.Diagnostics.EventLog/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Sv1R53MRDQIPJqleLKadxETgmQBu6qUlqJEsd9KgPWxIryFct\u002B2\u002BpMz2AbBgTEZ25MnuzHMo/ycP/bdGgQUW5g==",
+      "path": "system.diagnostics.eventlog/11.0.0",
+      "hashPath": "system.diagnostics.eventlog.11.0.0.nupkg.sha512"
+    },
+    "System.Formats.Nrbf/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3VhagtZ/gRZPJsk8jYsuvA1X2cvJ5bGvZorR9vO5OkAXXS1rIgRJKqJEvsJ9Qn4KwOH\u002BdMxtygJqgYbfixtidg==",
+      "path": "system.formats.nrbf/11.0.0",
+      "hashPath": "system.formats.nrbf.11.0.0.nupkg.sha512"
+    },
+    "System.IO.Hashing/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JQD\u002B64uAIiIKgNjj7kNoV8K413gu360WA84WrYCIur45hbKqBEoKa2TDmnWOCD3Yhcm6HYE3pud4TIucFA/p4g==",
+      "path": "system.io.hashing/11.0.0",
+      "hashPath": "system.io.hashing.11.0.0.nupkg.sha512"
+    },
+    "System.Memory.Data/10.0.10": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-roR\u002B5AeOpflUxJQlqSfsZs/Bvi1uw4KBuTkIgF1e8l0RdalG4AUn84\u002BsjJLclEfOV85gAjc8\u002BPp540qjDE5UIg==",
+      "path": "system.memory.data/10.0.10",
+      "hashPath": "system.memory.data.10.0.10.nupkg.sha512"
+    },
+    "System.Reflection.MetadataLoadContext/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-xnpIHcXi1u3c538l37929Nc00hWPcwx2t/M\u002BT1M/wHeWgcMmiKC4mFD4\u002BkSnDZG\u002BlWXNKIuHbbFUxOGVEQT/Cg==",
+      "path": "system.reflection.metadataloadcontext/11.0.0",
+      "hashPath": "system.reflection.metadataloadcontext.11.0.0.nupkg.sha512"
+    },
+    "System.Resources.Extensions/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-A5P0Q3ZzMG\u002Buvp/flI3EP1vl3ANjlsgLvZ\u002BcS9Y3FdLE4EjPgtj8JAhO3kVOCAxsHz004m82yAEjNL/vOWwZAA==",
+      "path": "system.resources.extensions/11.0.0",
+      "hashPath": "system.resources.extensions.11.0.0.nupkg.sha512"
+    },
+    "System.Security.Cryptography.Pkcs/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9cAyft5nLZQsfm7XpNMjju6MB9sX79pwyF7/DEF4hBgswTrG1zoS0Xgrek7C2CIOBdZ8XaBeX4p65SEr6twQ7w==",
+      "path": "system.security.cryptography.pkcs/11.0.0",
+      "hashPath": "system.security.cryptography.pkcs.11.0.0.nupkg.sha512"
+    },
+    "System.Security.Cryptography.ProtectedData/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-AZEOQz6M21S48hm7OsApgUPELiGH9gSMJ19y4HcO3eV\u002BRLyDV6xHJkQSMWeet4IeXE8YD6qp069yIPAXRFbeCQ==",
+      "path": "system.security.cryptography.protecteddata/11.0.0",
+      "hashPath": "system.security.cryptography.protecteddata.11.0.0.nupkg.sha512"
+    },
+    "System.Security.Cryptography.Xml/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-i7kh35NKcDNdNg8Sjy1KXRzdjCEJhsAGqtA4ZAmTZGIxXg4DdqvekZMLNTzVqH1WhiiNianb/LW1\u002BGnhZZUa3w==",
+      "path": "system.security.cryptography.xml/11.0.0",
+      "hashPath": "system.security.cryptography.xml.11.0.0.nupkg.sha512"
+    },
+    "System.ServiceProcess.ServiceController/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4REwXmNeqEP8hE0p\u002BT6rTGnRpcwGJHT3rCyHGCmmmMahwW0st2hdT1RZXWUXQrcIWDR28hPxBr2AOAzC0nQ4WQ==",
+      "path": "system.serviceprocess.servicecontroller/11.0.0",
+      "hashPath": "system.serviceprocess.servicecontroller.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.DotNet.Cli/11.0.100-rtm.26529.118": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.DotNet.Cli.CommandLine/11.0.100-rtm.26529.118": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.DotNet.Cli.CoreUtils/11.0.100-rtm.26529.118": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.DotNet.Cli.Definitions/11.0.100-rtm.26529.118": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.DotNet.Cli.Utils/11.0.100-rtm.26529.118": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.DotNet.Configurer/11.0.100-rtm.26529.118": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.DotNet.InternalAbstractions/11.0.100-rtm.26529.118": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.DotNet.NativeWrapper/11.0.100-rtm.26529.118": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.DotNet.ProjectTools/11.0.100-rtm.26529.118": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.DotNet.TemplateLocator/11.0.100-rtm.26529.118": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.NET.Sdk.WorkloadManifestReader/11.0.100-rtm.26529.118": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.NET.Sdk.WorkloadMSBuildSdkResolver/11.0.100-rtm.26529.118": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.TemplateEngine.Abstractions/11.0.100": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.TemplateEngine.Cli/11.0.100-rtm.26529.118": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.TemplateEngine.Core/11.0.100": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.TemplateEngine.Core.Contracts/11.0.100": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.TemplateEngine.Edge/11.0.100": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.TemplateEngine.Orchestrator.RunnableProjects/11.0.100": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.TemplateEngine.Utils/11.0.100": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.TemplateSearch.Common/11.0.100": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Win32.Msi/11.0.100-rtm.26529.118": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "System.CommandLine.StaticCompletions/11.0.100-rtm.26529.118": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "tool_msbuild/11.0.100-rtm.26529.118": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "tool_nuget/11.0.100-rtm.26529.118": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "dotnet/11.0.100.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MSBuild/15.1.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.DotNet.SdkResolver/11.0.100.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "dotnet.deps.json/11.0.100": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

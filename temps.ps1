@@ -1,20 +1,25 @@
 Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
 
-# --- BEZ zadnego Add-Type z kodem C# - tylko czysty PowerShell, PS2EXE to lubi ---
+$baseDir = [System.AppDomain]::CurrentDomain.BaseDirectory
+if ([string]::IsNullOrWhiteSpace($baseDir)) {
+    $baseDir = if ($PSScriptRoot) { $PSScriptRoot } else { (Get-Location).Path }
+}
+$dllPath = Join-Path (Join-Path $baseDir.TrimEnd('\') "LibreHardwareMonitor") "LibreHardwareMonitorLib.dll"
 
-$dllPath = "D:\Program Files (x86)\LibreHardwareMonitor\LibreHardwareMonitorLib.dll"
-if (Test-Path $dllPath) {
+if (Test-Path -LiteralPath $dllPath) {
     Add-Type -Path $dllPath
     $computer = New-Object LibreHardwareMonitor.Hardware.Computer
     $computer.IsMotherboardEnabled = $true
     $computer.IsCpuEnabled = $true
     $computer.IsGpuEnabled = $true
+    $computer.IsMemoryEnabled = $true
     $computer.IsStorageEnabled = $true
     $computer.Open()
-} else { $computer = $null }
+} else {
+    $computer = $null
+}
 
-# ---------- OKNO - JASNE SZKLO, BEZ MLEKA ----------
 $form = New-Object System.Windows.Forms.Form
 $form.Text = "Temperatury"
 $form.FormBorderStyle = [System.Windows.Forms.FormBorderStyle]::None
@@ -25,12 +30,11 @@ $form.TopMost = $true
 $form.ShowInTaskbar = $false
 $form.KeyPreview = $true
 
-# Szklo a nie mleko: biale tlo + niska kryjaca warstwa.
-# Opacity 0.62 = duzo przeswitu, 0.75 = wiecej krycia. NIE dawaj 0.88-1.0, bo wtedy robi sie mleko.
+
 $form.BackColor = [System.Drawing.Color]::FromArgb(255, 255, 255)
 $form.Opacity = 0.62
 
-# Zaokraglona pigulka - czysty PowerShell, bez klasy C#
+ 
 $path = New-Object System.Drawing.Drawing2D.GraphicsPath
 $path.AddArc(0, 0, 34, 34, 180, 90)
 $path.AddArc(($form.Width - 34), 0, 34, 34, 270, 90)

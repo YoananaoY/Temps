@@ -1,6 +1,10 @@
-﻿*.exe
-*.pdb
+bin/
+obj/
+publish/
+publish_v2/
+.vs/
+.vscode/
 *.user
 *.suo
-.vs/
-LibreHardwareMonitorLib.dll
+*.log
+push_to_github.ps1
