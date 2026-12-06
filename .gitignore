@@ -8,3 +8,4 @@ publish_v2/
 *.suo
 *.log
 push_to_github.ps1
+*.ps1
